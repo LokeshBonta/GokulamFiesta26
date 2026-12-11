@@ -201,6 +201,90 @@ main a[href="finance.html"]:hover,main a[href="finance.html"]:focus-visible{back
 header.floral-hero .cover-heart-tiles{display:flex;justify-content:center;align-items:center;gap:12px;margin:18px auto 0}
 header.floral-hero .cover-heart-tiles span{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:13px;box-shadow:0 5px 18px #0005;border:1px solid #ffffff33}
 @media(max-width:600px){.schedule-panel .schedule-timeline .item{grid-template-columns:minmax(90px,34%) minmax(0,1fr);gap:10px}header.floral-hero .cover-heart-tiles span{width:48px;height:48px}header.floral-hero .cover-heart-tiles svg{width:26px;height:26px}}
+</style><style id="fiesta-gala-edition">
+/* Gala invitation: restrained red, black and white, generous whitespace and fine double rules. */
+:root{--gala-red:#98051d;--gala-ink:#141013;--gala-paper:#fff;--gala-rule:#98051d38}
+html{scroll-behavior:smooth}
+body{background-color:#141013!important;background-image:radial-gradient(ellipse at 50% 0%,#4c101e 0%,#171215 58%,#100e10 100%)!important;background-size:100% 100%!important;background-attachment:fixed!important;background-position:center!important;color:var(--gala-ink)}
+header.floral-hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:clamp(610px,90svh,900px);padding:clamp(76px,11vw,130px) 30px;box-shadow:0 18px 70px #0005}
+header.floral-hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 35%,#5a071b44,transparent 65%),linear-gradient(145deg,#09070ad9,#2e0717ad 45%,#09070ae8)}
+header.floral-hero::after{content:"";position:absolute;inset:clamp(13px,2.4vw,32px);border:1px solid #ffffff7d;outline:1px solid #ffffff35;outline-offset:-7px;pointer-events:none;z-index:1}
+header.floral-hero>.eyebrow:first-child{letter-spacing:.27em;font-weight:600;color:#fff!important;line-height:1.6}
+header.floral-hero h1{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(42px,10vw,112px);letter-spacing:-.035em;line-height:1.04;margin:29px auto 16px;text-shadow:0 4px 28px #0007}
+header.floral-hero h1 span{font-size:.73em;color:#fff;letter-spacing:.095em;font-weight:600;margin-top:9px}
+header.floral-hero h1::after{content:"";display:block;width:clamp(100px,24vw,230px);height:1px;margin:25px auto 0;background:linear-gradient(90deg,transparent,#fff,transparent)}
+header.floral-hero p{font-weight:400;letter-spacing:.035em;color:#fff;margin:13px auto;max-width:650px}
+header.floral-hero p:first-of-type{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(17px,3vw,24px);margin-bottom:34px}
+header.floral-hero #status{font-size:11px;letter-spacing:.2em;color:#fff}
+header.floral-hero .clock{max-width:540px;gap:12px;margin:20px auto!important}
+header.floral-hero .clock div,header.floral-hero .clock div:nth-child(odd),header.floral-hero .clock div:nth-child(even){border:1px solid #ffffff55;border-radius:5px;background:linear-gradient(150deg,#ffffff12,#ffffff04)!important;box-shadow:0 10px 25px #0002;backdrop-filter:blur(8px);padding:17px 3px}
+header.floral-hero .clock strong{font-family:"Playfair Display",Georgia,serif;font-size:clamp(30px,6.5vw,59px)!important;font-weight:600;letter-spacing:-.035em}
+header.floral-hero .clock small{font-size:clamp(8px,1.7vw,11px)!important;letter-spacing:.16em}
+header.floral-hero .cover-heart-tiles{margin-top:22px;gap:10px}
+header.floral-hero .cover-heart-tiles span{width:43px;height:43px;border-radius:50%;padding:0;box-shadow:none;border:1px solid #ffffff70}
+header.floral-hero .cover-heart-tiles svg{width:22px;height:22px}
+main{max-width:1120px;padding:40px 20px 70px}
+main .jump{max-width:1000px;gap:10px;margin:0 auto 34px}
+main .jump a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;border:1px solid #ffffff5e!important;border-radius:3px;color:#fff!important;background:#ffffff08!important;padding:10px 20px;font-size:13px!important;font-weight:500;letter-spacing:.035em;transition:background .2s,color .2s}
+main .jump a:hover,main .jump a:focus-visible{background:#fff!important;color:var(--gala-red)!important}
+.schedule-panel,#menu.feast-sheet,#participation.floral-section,#arrangements.floral-section,#our-people .cloud-panel{width:min(1060px,calc(100vw - 36px));margin-top:34px;background:radial-gradient(ellipse at 0% 0%,#fff1f3,transparent 35%),radial-gradient(ellipse at 100% 100%,#fff1f3,transparent 36%),#fff;box-shadow:0 15px 45px #0003;border:1px solid #b67d85;border-radius:7px}
+.schedule-panel::before,#menu.feast-sheet::before,#participation.floral-section::before,#arrangements.floral-section::before,#our-people .cloud-panel::before{display:block;content:"";position:absolute;inset:8px;border:1px solid #98051d40;border-radius:2px;pointer-events:none;z-index:-1}
+.schedule-panel,#menu.feast-sheet,#arrangements.floral-section{padding:clamp(82px,10vw,130px) clamp(30px,8vw,100px)}
+.schedule-floral,#menu.feast-sheet>.site-flower,#participation.floral-section>.site-flower,#arrangements.floral-section>.site-flower,#our-people .cloud-panel>.site-flower{width:clamp(88px,17vw,182px);opacity:.84}
+.schedule-kicker,.feast-kicker,.grand-kicker,.cloud-kicker{font-size:11px!important;letter-spacing:.24em;font-weight:600;color:var(--gala-red);line-height:1.6}
+.schedule-panel #programme,#menu #feast-title,#participation h2,#arrangements h2,#our-people #cloud-title{font-size:clamp(30px,5.3vw,52px);font-weight:600;letter-spacing:-.035em;color:var(--gala-red)!important}
+.schedule-panel #programme::after,#menu #feast-title::after,#our-people #cloud-title::after{content:"";display:block;width:100px;height:1px;margin:21px auto 0;background:linear-gradient(90deg,transparent,var(--gala-red),transparent)}
+.schedule-panel .schedule-timeline{padding-left:20px;margin-top:28px}
+.schedule-panel .schedule-timeline::before{left:4px;background:var(--gala-rule)}
+.schedule-panel .schedule-timeline .item{padding:18px 0!important;border-bottom:1px solid #98051d18!important;grid-template-columns:minmax(120px,32%) minmax(0,1fr);gap:18px}
+.schedule-panel .schedule-timeline .item:last-child{border-bottom:0!important}
+.schedule-panel .schedule-timeline .item::before{left:-19px;top:26px;width:8px;height:8px;transform:rotate(45deg);border-radius:0;background:var(--gala-red)}
+.feast-content{max-width:780px}
+#menu .feast-list{gap:30px 35px}
+#menu .feast-group{padding:18px 0 0;border-top:1px solid #98051d35}
+#menu .feast-group h3{font-weight:600;font-size:clamp(21px,3.2vw,30px);color:var(--gala-red)!important}
+#menu .feast-group ul{gap:7px}
+#menu .feast-group li{font-size:clamp(14px,2vw,17px);line-height:1.5;font-weight:400;padding-left:13px;position:relative}
+#menu .feast-group li::before{content:"";position:absolute;left:0;top:.7em;width:4px;height:4px;background:var(--gala-red);transform:rotate(45deg)}
+#menu .feast-group-2 ul{column-gap:35px}
+#menu .feast-volunteers{margin-top:13px;border-top:1px dotted #98051d40}
+#menu .feast-volunteers strong{font-weight:600}
+#participation.floral-section{padding:clamp(80px,10vw,120px) 24px}
+#participation .stat strong{font-weight:600!important;font-size:clamp(75px,15vw,145px)!important;color:var(--gala-red)!important}
+#participation .stat:nth-child(2) strong{color:var(--gala-ink)!important}
+#participation .stat small{letter-spacing:.18em;font-weight:500}
+#participation .grand-ornament,#arrangements .grand-rule{color:var(--gala-red)}
+#our-people{margin-top:0}
+#our-people .cloud-panel{padding:clamp(80px,10vw,120px) clamp(12px,4vw,40px) clamp(55px,8vw,95px)}
+#our-people .heart-word-cloud{max-width:850px;margin:12px auto 0}
+main p:has(>a[href="finance.html"]){margin:30px auto}
+main a[href="finance.html"]{border:1px solid #fff8;background:#fff;color:var(--gala-red)!important;border-radius:3px;box-shadow:0 10px 28px #0003;letter-spacing:.025em;font-weight:600}
+main a[href="finance.html"]:hover,main a[href="finance.html"]:focus-visible{background:var(--gala-red);color:#fff!important;border-color:#fff8}
+footer.floral-footer{border-top:1px solid #ffffff44;background:#100e10!important;padding:45px 65px;font-weight:600;letter-spacing:.02em}
+a:focus-visible{outline:2px solid #b72a44;outline-offset:4px}
+@media(max-width:600px){
+header.floral-hero{min-height:610px;padding:63px 29px 58px}
+header.floral-hero .eyebrow:first-child{font-size:10px;letter-spacing:.16em}
+header.floral-hero .clock{gap:6px}
+header.floral-hero .clock div{padding:15px 2px}
+header.floral-hero p{font-size:14px;line-height:1.6}
+main{padding:25px 12px 45px}
+main .jump{gap:7px;margin-bottom:24px}
+main .jump a{padding:9px 12px;font-size:12px!important}
+.schedule-panel,#menu.feast-sheet,#participation.floral-section,#arrangements.floral-section,#our-people .cloud-panel{width:calc(100vw - 24px);margin-top:24px}
+.schedule-panel,#menu.feast-sheet,#arrangements.floral-section{padding:67px 23px 60px}
+.schedule-panel .schedule-timeline .item{grid-template-columns:minmax(88px,34%) minmax(0,1fr);gap:10px;padding:14px 0!important;font-size:13px!important}
+.schedule-panel .schedule-timeline .item::before{top:20px}
+#menu .feast-list{gap:23px 16px}
+#menu .feast-group-2 ul{column-gap:16px}
+#menu .feast-group li{font-size:13px;padding-left:10px}
+#menu .feast-group h3{font-size:20px}
+#participation.floral-section{padding:65px 17px 58px}
+#participation .stat strong{font-size:clamp(65px,18vw,95px)!important}
+#participation .stat small{font-size:11px!important;letter-spacing:.1em}
+#our-people .cloud-panel{padding:65px 8px 50px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style></head><body><svg class="schedule-floral-defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true"><defs>
 <g id="fiesta-leaf"><path d="M0 0C-9-20 2-36 11-44C24-23 17-8 0 0Z" fill="currentColor"/><path d="M0 0Q8-20 11-36" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/></g>
 <g id="fiesta-petal"><path d="M0 0C-19-7-29-24-17-34C-8-43 8-40 16-31C24-20 15-6 0 0Z" fill="currentColor" stroke="var(--petal-edge,#900000)" stroke-width=".9"/></g>
